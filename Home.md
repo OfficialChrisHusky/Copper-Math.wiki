@@ -1,0 +1,1 @@
+Welcome to the Copper-Math wiki! Here you can find a description and tutorial on how the CMath library works and how to use it.
